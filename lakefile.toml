@@ -1,0 +1,5 @@
+name = "hklaw"
+version = "0.1.0"
+defaultTargets = ["HKLaw"]
+[[lean_lib]]
+name = "HKLaw"

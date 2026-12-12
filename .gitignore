@@ -1,0 +1,6 @@
+.lake/
+__pycache__/
+source/*.zip
+data/*.sqlite*
+*.part
+.DS_Store

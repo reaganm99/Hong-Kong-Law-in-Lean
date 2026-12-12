@@ -1,0 +1,7 @@
+* text=auto eol=lf
+source/*.json -text
+data/*.csv -text
+*.lean linguist-language=Lean
+HKLaw/*.txt linguist-generated=true
+data/* linguist-generated=true
+output/* linguist-generated=true
