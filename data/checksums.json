@@ -1,0 +1,62 @@
+{
+  "en": {
+    "date": "2026-12-07T21:40:04",
+    "indexSHA256": "8a158f6e4f667dffdc68c95ea2085d15be90d3e4fc748acfce1d31a933df0bc7",
+    "packages": [
+      {
+        "url": "https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_1_cap_300_en.zip",
+        "bytes": 235946241,
+        "sha256": "C58BD196A222E02656BEF36686E4BF01A5124EBF94633B2F1A50FDA4FF5E7D48",
+        "xml": 1386
+      },
+      {
+        "url": "https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_301_cap_600_en.zip",
+        "bytes": 560590616,
+        "sha256": "95E4B991898B172593D1CC8AD5B72FB963BE6F117A940A9AE46DA99C770770A8",
+        "xml": 1386
+      },
+      {
+        "url": "https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_601_cap_end_en.zip",
+        "bytes": 129351805,
+        "sha256": "90DF20C64CFC8001790C3FF27D19F5F5058489C64DD368C729E5FBE91AB421B5",
+        "xml": 340
+      },
+      {
+        "url": "https://resource.data.one.gov.hk/doj/data/hkel_c_instruments_en.zip",
+        "bytes": 51811189,
+        "sha256": "51A4D2F38E2D025DF4AE2E96292CAF8E6FE7B93B7EBA7514BF8B8A9D81271B26",
+        "xml": 62
+      }
+    ]
+  },
+  "zh-Hant": {
+    "date": "2026-12-07T21:40:09",
+    "indexSHA256": "3f48330a8d2b90db3eb9d9cb06afadb5777382923e74fee68d01f95a389da11a",
+    "packages": [
+      {
+        "url": "https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_1_cap_300_zh-Hant.zip",
+        "bytes": 220319747,
+        "sha256": "2C0D40B2230BF86BBEE09C5A5511A10E36DC0ABB62EEA1983EE8EBC3BA124A40",
+        "xml": 1386
+      },
+      {
+        "url": "https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_301_cap_600_zh-Hant.zip",
+        "bytes": 551881395,
+        "sha256": "FB7AFB870945FF0568EDC061354CB98941329B2A2E8125B866547BA6D07699CF",
+        "xml": 1386
+      },
+      {
+        "url": "https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_601_cap_end_zh-Hant.zip",
+        "bytes": 126114975,
+        "sha256": "5CACC061E274CF704BC7A83869D06466D09B9698D44F6B2C70102F5507ADC7CE",
+        "xml": 340
+      },
+      {
+        "url": "https://resource.data.one.gov.hk/doj/data/hkel_c_instruments_zh-Hant.zip",
+        "bytes": 51049323,
+        "sha256": "85ED0A7EC778F2CE89E7B99393B96839A8CA96B1A6EC4F257529059CCAB8D85D",
+        "xml": 62
+      }
+    ]
+  }
+}
