@@ -80,6 +80,10 @@ header{background:var(--dark);color:white;border-top:5px solid #bf8554}
 h1{font:600 clamp(28px,3.1vw,42px)/1.25 var(--serif);margin:8px 0 0;letter-spacing:.055em}
 .heroRight{text-align:right;line-height:1.8;color:#d3e5e1;font-size:13px;letter-spacing:.03em}
 .heroRight strong{display:block;color:#f9f8eb;font-size:17px;font-weight:550}
+#help{margin:16px 0;color:var(--sub);font-size:14px}
+#help[open]{padding-bottom:12px;border-bottom:1px solid var(--rule)}
+#help p{margin:9px 0 0;max-width:90ch}
+#help button{margin:6px 8px 0 0;color:var(--green);font-weight:550}
 a{color:var(--green);text-underline-offset:3px}
 a:hover{text-decoration-thickness:2px}
 button,select,input{font:inherit;color:inherit}
@@ -191,6 +195,17 @@ noscript{display:block;margin:24px 0;padding:18px;background:#fbefe4}
 </div></header>
 <main>
 <noscript>请在浏览器中启用 JavaScript，以便离线查阅内嵌的双语目录。</noscript>
+<details id="help">
+ <summary lang="zh-Hant">使用指南 · 社區查詢與立法審議　<span lang="en">Help · Community enquiries and legislative scrutiny</span></summary>
+ <p lang="zh-Hant"><strong>市民及社區團體</strong>　準備業主大會資料時，可查第 344 章，在結果中找到第 344B 章的第三者風險保險規例。按「中文」或「EN」連到官方原文。</p>
+ <p lang="en"><strong>Residents and community groups</strong>　For an owners’ meeting, look up Cap. 344 and find the regulation on third party risks insurance under Cap. 344B. Select “中文” or “EN” for the official text.</p>
+ <button id="communityExample" type="button">查看第 344 章 · Explore Cap. 344</button>
+ <p lang="zh-Hant"><strong>立法會議員及其團隊</strong>　查看第 372 章的全部記錄，再選「生效 · 码 1」比較結果。預設的「生效类」包括四項暫時中止實施的附屬法例。按「导出筛选结果」可下載當前清單。</p>
+ <p lang="en"><strong>Legislative Council members and staff</strong>　Review all Cap. 372 records, then select “生效 · 码 1” (status code 1). The default “生效类” category includes four suspended entries. Select “导出筛选结果” to export the filtered list.</p>
+ <button id="scrutinyExample" type="button">查看第 372 章 · Explore Cap. 372</button>
+ <p lang="zh-Hant">離線可按章號及題名搜尋，查閱官方原文須聯網。本項目屬獨立研究，與立法會並無隸屬關係。</p>
+ <p lang="en">Search titles and chapter numbers offline. Official texts require internet access. This independent project is unaffiliated with the Legislative Council.</p>
+</details>
 <nav id="groups" class="group" aria-label="法例范围"></nav>
 <p id="hint" class="hint"></p>
 <section class="box" aria-label="检索目录">
@@ -222,7 +237,7 @@ noscript{display:block;margin:24px 0;padding:18px;background:#fbefe4}
 </main>
 <footer>
  <details><summary>如何读数、引用与复核</summary>
- <p>条例（O）和附属法例（S）采用律政司的分类与章号。已失效和尚未实施的条目仍有最新编订版本。文书（I）另列，包含《基本法》、其他文件，也包含部分本地条例。主表数量不能直接当作全港一切现行法律的数量。</p>
+ <p>条例（O）和附属法例（S）采用律政司的分类与章号。已失效和尚未实施的条目仍有最新编订版本。文书（I）另列，其中也有部分本地条例。主表数量不能直接当作全港一切现行法律的数量。</p>
  <p>状态栏采用官方章节类别及状态码。“生效类”对应 InEffect，其中状态码 5 的条目已暂时中止实施。“版本日期”记录该编订本的时间，不能代替每一条的生效日期或个案适用判断。标记“有铅笔标注”表示官方目录的 isPencilMarked 为真。</p>
  <p>中英文题名及链接依原目录配对。按章号查看同章的附属法例，或使用题名关键词（支持部分简繁字匹配）。导出文件是当前筛选的全部结果。点“中文”或“EN”需联网，页面的搜索、分页和导出均可离线使用。</p>
  <p>请对照电子版香港法例中带核证明记的文本及相关宪报。<a href="https://www.elegislation.gov.hk/importantnotices" target="_blank" rel="noopener noreferrer">核证说明</a>　<a href="https://www.elegislation.gov.hk/datagovhk/hkel_list_json-dictionary_en.pdf" target="_blank" rel="noopener noreferrer">目录数据字典</a>　<a href="https://egazette.gld.gov.hk/" target="_blank" rel="noopener noreferrer">政府宪报</a></p>
@@ -355,6 +370,8 @@ $('query').oninput=()=>{family='';refresh()};
 $('sort').onchange=refresh;$('pageSize').onchange=refresh;$('reset').onclick=reset;$('save').onclick=exportCSV;
 $('list').onclick=e=>{const b=e.target.closest('[data-family]');if(b)showFamily(b.dataset.family)};
 $('unfamily').onclick=()=>{family='';refresh()};
+$('communityExample').onclick=()=>showFamily('344');
+$('scrutinyExample').onclick=()=>showFamily('372');
 $('see542').onclick=()=>showFamily('542');
 $('see155L').onclick=()=>{scope='OS';state='effective';family='';$('query').value='155L';refresh();topOfTable()};
 $('broaden').onclick=()=>{if(selectRows(scope,'any',$('query').value,family,'idx').visible.length){state='any';refresh()}else reset()};
